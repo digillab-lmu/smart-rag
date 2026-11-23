@@ -230,12 +230,13 @@ even-year LTS is accepted after a warning. Backup and restore have been
 exercised machine to machine, with the restored installation measured against
 its source document by document.
 
-Known limits, stated because finding them later is worse:
+Known limits:
 
 - **The embedding model cannot be changed after the first ingest** without
   re-indexing everything.
 - **LTI needs domain mode.** An LMS registration points at fixed institutional
   URLs, which a tailnet does not provide.
+- **Flowise as our no-code environment to develop the agents is discontinued since August 2026.** Langflow will be used in the next release, but this will lead to breaking changes as it is an integral part of LMU SMART RAG. 
 
 ---
 
