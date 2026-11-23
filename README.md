@@ -236,7 +236,8 @@ Known limits:
   re-indexing everything.
 - **LTI needs domain mode.** An LMS registration points at fixed institutional
   URLs, which a tailnet does not provide.
-- **Flowise as our no-code environment to develop the agents is discontinued since August 2026.** Langflow will be used in the next release, but this will lead to breaking changes as it is an integral part of LMU SMART RAG. 
+
+- **IMPORTANT: Flowise as our no-code environment to develop the agents is discontinued since August 2026.** Langflow will be used in the next release, but this will lead to breaking changes as it is an integral part of LMU SMART RAG. 
 
 ---
 
